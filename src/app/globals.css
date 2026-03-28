@@ -1,0 +1,51 @@
+:root {
+  --bg: #f4f4f3;
+  --panel: #ffffff;
+  --border: #e6e6e3;
+  --muted: #737373;
+  --text: #161616;
+  --dark: #111111;
+  --dark-panel: #171717;
+  --dark-border: #2c2c2c;
+  --dark-muted: #9d9d9d;
+  --accent: #2e6bff;
+  --shadow: 0 6px 24px rgba(17, 17, 17, 0.06);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Manrope", sans-serif;
+  color: var(--text);
+  background:
+    linear-gradient(to right, transparent 0, transparent 211px, #e8e8e5 212px, transparent 213px, transparent calc(100% - 212px), #e8e8e5 calc(100% - 211px), transparent calc(100% - 210px)),
+    linear-gradient(to bottom, transparent 0, transparent 193px, #ecece8 194px, transparent 195px),
+    var(--bg);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+nextjs-portal,
+[data-next-badge-root],
+[data-nextjs-toast],
+[data-next-mark],
+.dev-tools-indicator-root,
+.dev-tools-indicator-menu {
+  display: none !important;
+}
